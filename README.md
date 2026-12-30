@@ -1,8 +1,13 @@
 # 普陀山 · Mount Putuo
 
-[在线游览](https://ironadd.github.io/putuoshan-3d/) · [下载 Blender 与 GLB](https://github.com/ironadd/putuoshan-3d/releases/latest/download/putuoshan-3d-models.zip) · [发布记录](https://github.com/ironadd/putuoshan-3d/releases)
+**[在线游览 · Live tour ↗](https://ironadd.github.io/putuoshan-3d/)**　·　[模型下载 · Blender + GLB](https://github.com/ironadd/putuoshan-3d/releases/latest/download/putuoshan-3d-models.zip)　·　[山河入境 · Explore China in 3D](https://ironadd.github.io/)
 
-![南海观音的手势、法轮与璎珞](docs/preview.jpg)
+从客轮栈桥穿过普济寺，循香云路登佛顶山，再近看南海观音。<br>
+[Inspect the crown of the Guanyin statue](https://ironadd.github.io/putuoshan-3d/#crown) from close range. For a wider view, follow the island trail from the ferry pier past Puji Temple and up Foding Mountain.
+
+[![南海观音的手势、法轮与璎珞](docs/preview.jpg)](https://ironadd.github.io/putuoshan-3d/)
+
+[发布记录](https://github.com/ironadd/putuoshan-3d/releases)
 
 从客轮栈桥登岸，沿石道穿过入三摩地坊，在海印池中桥看荷叶和飞檐。到普济寺山门可拐入院落，也可继续向东去看多宝塔。沿沙滩北行到法雨寺，再循香云路登佛顶山。南线经紫竹林与潮音洞到达龙湾岗，可以换到[宝冠近景](https://ironadd.github.io/putuoshan-3d/#crown)观察南海观音的眉眼与冠饰。
 
@@ -75,3 +80,21 @@ python tools/stone.py
 produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
 
 The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.
+
+## 下一站 · Where to next?
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="https://ironadd.github.io/wutaishan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/wutaishan.webp" alt="五台山 · Mount Wutai"><br><strong>五台山</strong><br><sub>Mount Wutai</sub></a><br><a href="https://github.com/ironadd/wutaishan-3d">源码 · Code</a></td>
+<td align="center" width="33%"><a href="https://ironadd.github.io/jiuhuashan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/jiuhuashan.webp" alt="九华山 · Mount Jiuhua"><br><strong>九华山</strong><br><sub>Mount Jiuhua</sub></a><br><a href="https://github.com/ironadd/jiuhuashan-3d">源码 · Code</a></td>
+<td align="center" width="33%"><a href="https://ironadd.github.io/emeishan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/emeishan.webp" alt="峨眉山 · Mount Emei"><br><strong>峨眉山</strong><br><sub>Mount Emei</sub></a><br><a href="https://github.com/ironadd/emeishan-3d">源码 · Code</a></td>
+</tr>
+</table>
+
+**[山河入境 · 数字中国 3D 山河](https://ironadd.github.io/)**　·　[查找游线 · Find a route](https://ironadd.github.io/#routes)　·　[系列索引 · All 35 projects](https://github.com/ironadd/ironadd.github.io)
+
+---
+
+**[访问统计说明 · Privacy](https://ironadd.github.io/privacy.html)**　官方演示页只按日期和项目汇总浏览次数，不设置统计 Cookie。自行部署的副本不会上报。
+
+The official demo counts page views by day and project. No analytics cookies. Self-hosted copies do not report.
